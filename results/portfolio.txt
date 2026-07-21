@@ -1,0 +1,150 @@
+[surface-scanner] /:
+Condition: no_anomaly
+    - Phone User Agent: 200
+    - Desktop User Agent: 200
+    - Bot User Agent: 200
+
+[surface-scanner] /home:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /about:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /contact:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /login:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /logout:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /register:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /signup:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /dashboard:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /profile:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /settings:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /admin:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api/v1:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api/v1/users:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api/v1/auth:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api/v1/login:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api/v1/register:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /api/v1/data:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /docs:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /swagger:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /health:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /status:
+Condition: no_anomaly
+    - Phone User Agent: 404
+    - Desktop User Agent: 404
+    - Bot User Agent: 404
+
+[surface-scanner] /robots.txt:
+Condition: no_anomaly
+    - Phone User Agent: 200
+    - Desktop User Agent: 200
+    - Bot User Agent: 200
+
+[surface-scanner] /sitemap.xml:
+Condition: no_anomaly
+    - Phone User Agent: 200
+    - Desktop User Agent: 200
+    - Bot User Agent: 200
+
